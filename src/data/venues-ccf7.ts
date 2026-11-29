@@ -2683,4 +2683,17 @@ export const CCF7_VENUES: Venue[] = [
     startYear: 2018,
     dblp: '',
   },
+  {
+    id: 'cogsci',
+    short: 'CogSci',
+    full: 'Annual Meeting of the Cognitive Science Society',
+    type: 'conference',
+    area: 'cross',
+    rank: 'B',
+    provider: 'openalex',
+    oa: 'S4306523994',
+    recurrence: 'annual',
+    startYear: 2018,
+    dblp: '',
+  },
 ];
