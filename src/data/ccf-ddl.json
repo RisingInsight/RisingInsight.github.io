@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T00:16:06.730Z",
+  "fetchedAt": "2026-12-23T11:19:04.112Z",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "count": 30,
   "entries": [
@@ -574,6 +574,28 @@
       "openalexId": null
     },
     {
+      "id": "iccv",
+      "title": "ICCV",
+      "description": "IEEE International Conference on Computer Vision",
+      "sub": "AI",
+      "rank": "A",
+      "dblp": "iccv",
+      "year": 2027,
+      "confId": "iccv27",
+      "link": "https://iccv.thecvf.com/Conferences/2027",
+      "timezone": "AoE",
+      "date": "October 5-7, 2027",
+      "place": "Hong Kong, China",
+      "timelines": [
+        {
+          "comment": "",
+          "abstract": "2027-03-04 23:59:59",
+          "deadline": "2027-03-11 23:59:59"
+        }
+      ],
+      "openalexId": null
+    },
+    {
       "id": "kr",
       "title": "KR",
       "description": "International Conference on Principles of Knowledge Representation and Reasoning",
@@ -613,28 +635,6 @@
           "comment": "Main track; phase 1 notification June 11; author response June 26-30.",
           "abstract": "2027-04-26 23:59:59",
           "deadline": "2027-04-30 23:59:59"
-        }
-      ],
-      "openalexId": null
-    },
-    {
-      "id": "iccv",
-      "title": "ICCV",
-      "description": "IEEE International Conference on Computer Vision",
-      "sub": "AI",
-      "rank": "A",
-      "dblp": "iccv",
-      "year": 2027,
-      "confId": "iccv27",
-      "link": "https://iccv.thecvf.com/Conferences/2027",
-      "timezone": "AoE",
-      "date": "October 5-7, 2027",
-      "place": "Hong Kong, China",
-      "timelines": [
-        {
-          "comment": "",
-          "abstract": null,
-          "deadline": "TBD"
         }
       ],
       "openalexId": null
