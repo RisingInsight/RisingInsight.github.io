@@ -2683,4 +2683,17 @@ export const CCF7_VENUES: Venue[] = [
     startYear: 2018,
     dblp: '',
   },
+  {
+    id: 'asru',
+    short: 'ASRU',
+    full: 'Automatic Speech Recognition and Understanding Workshop',
+    type: 'conference',
+    area: 'multimedia',
+    rank: 'C',
+    provider: 'openalex',
+    oa: 'S7407088663',
+    recurrence: 'annual',
+    startYear: 2018,
+    dblp: '',
+  },
 ];
