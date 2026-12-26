@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T23:49:36.462Z",
+  "fetchedAt": "2026-12-26T10:53:41.797Z",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "count": 30,
   "entries": [
@@ -109,33 +109,6 @@
           "comment": "",
           "abstract": "2026-05-05 11:59:59",
           "deadline": "2026-05-07 11:59:59"
-        }
-      ],
-      "openalexId": null
-    },
-    {
-      "id": "emnlp",
-      "title": "EMNLP",
-      "description": "The annual Conference on Empirical Methods in Natural Language Processing",
-      "sub": "AI",
-      "rank": "B",
-      "dblp": "emnlp",
-      "year": 2026,
-      "confId": "emnlp26",
-      "link": "https://2026.emnlp.org/",
-      "timezone": "UTC-12",
-      "date": "October 25-27, 2026",
-      "place": "Budapest, Hungary (Hybrid)",
-      "timelines": [
-        {
-          "comment": "ARR Submission",
-          "abstract": null,
-          "deadline": "2026-05-25 23:59:59"
-        },
-        {
-          "comment": "Commitment deadline for papers with ARR reviews and meta-reviews",
-          "abstract": null,
-          "deadline": "2026-08-02 23:59:59"
         }
       ],
       "openalexId": null
@@ -591,6 +564,28 @@
           "comment": "",
           "abstract": "2027-03-04 23:59:59",
           "deadline": "2027-03-11 23:59:59"
+        }
+      ],
+      "openalexId": null
+    },
+    {
+      "id": "emnlp",
+      "title": "EMNLP",
+      "description": "The annual Conference on Empirical Methods in Natural Language Processing",
+      "sub": "AI",
+      "rank": "B",
+      "dblp": "emnlp",
+      "year": 2027,
+      "confId": "emnlp27",
+      "link": "https://2027.emnlp.org/",
+      "timezone": "UTC-12",
+      "date": "November 2-7, 2027",
+      "place": "Barceló Maya Riviera, Mexico",
+      "timelines": [
+        {
+          "comment": "ARR Submission",
+          "abstract": null,
+          "deadline": "2027-04-05 23:59:59"
         }
       ],
       "openalexId": null
