@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T12:55:13.522Z",
+  "fetchedAt": "2026-12-29T02:52:20.899Z",
   "source": "https://github.com/ccfddl/ccf-deadlines",
   "count": 30,
   "entries": [
@@ -65,28 +65,6 @@
           "comment": "",
           "abstract": null,
           "deadline": "2026-03-28 23:59:59"
-        }
-      ],
-      "openalexId": null
-    },
-    {
-      "id": "emsoft",
-      "title": "EMSOFT",
-      "description": "International Conference on Embedded Software",
-      "sub": "MX",
-      "rank": "B",
-      "dblp": "emsoft",
-      "year": 2026,
-      "confId": "emsoft26",
-      "link": "https://esweek.org/emsoft/",
-      "timezone": "AoE",
-      "date": "October 5-7, 2026",
-      "place": "Barcelona, Spain",
-      "timelines": [
-        {
-          "comment": "",
-          "abstract": "2026-03-23 23:59:59",
-          "deadline": "2026-03-30 23:59:59"
         }
       ],
       "openalexId": null
@@ -567,6 +545,28 @@
         }
       ],
       "openalexId": null
+    },
+    {
+      "id": "emsoft",
+      "title": "EMSOFT",
+      "description": "International Conference on Embedded Software",
+      "sub": "MX",
+      "rank": "B",
+      "dblp": "emsoft",
+      "year": 2027,
+      "confId": "emsoft27",
+      "link": "https://esweek.org/emsoft/",
+      "timezone": "AoE",
+      "date": "October 10-15, 2027",
+      "place": "Long Beach, California, USA",
+      "timelines": [
+        {
+          "comment": "",
+          "abstract": "2027-03-22 23:59:59",
+          "deadline": "2027-03-29 23:59:59"
+        }
+      ],
+      "openalexId": "https://openalex.org/S7407088516"
     },
     {
       "id": "emnlp",
