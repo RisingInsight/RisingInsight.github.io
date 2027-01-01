@@ -32,6 +32,7 @@ export const SNAPSHOT_MAP: Record<string, Record<number, string>> = {
     2024: '/data/cmame-2024.json',
     2025: '/data/cmame-2025.json',
     2026: '/data/cmame-2026.json',
+    2027: '/data/cmame-2027.json',
   },
   coling: {
     2024: '/data/coling-2024.json',
@@ -70,6 +71,7 @@ export const SNAPSHOT_MAP: Record<string, Record<number, string>> = {
     2024: '/data/cpc-2024.json',
     2025: '/data/cpc-2025.json',
     2026: '/data/cpc-2026.json',
+    2027: '/data/cpc-2027.json',
   },
   cvpr: {
     2026: '/data/cvpr-2026.json',
@@ -105,6 +107,7 @@ export const SNAPSHOT_MAP: Record<string, Record<number, string>> = {
     2024: '/data/jcp-2024.json',
     2025: '/data/jcp-2025.json',
     2026: '/data/jcp-2026.json',
+    2027: '/data/jcp-2027.json',
   },
   jmlr: {
     2024: '/data/jmlr-2024.json',
