@@ -66,6 +66,7 @@ export const SNAPSHOT_MAP: Record<string, Record<number, string>> = {
     2023: '/data/corl-2023.json',
     2024: '/data/corl-2024.json',
     2025: '/data/corl-2025.json',
+    2026: '/data/corl-2026.json',
   },
   cpc: {
     2024: '/data/cpc-2024.json',
